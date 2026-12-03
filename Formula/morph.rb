@@ -1,13 +1,13 @@
 class Morph < Formula
   desc "Behavioral version control for AI-assisted development"
   homepage "https://github.com/r/morph"
-  version "0.48.3"
+  version "0.49.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/r/morph/releases/download/v0.48.3/morph-aarch64-apple-darwin.tar.gz"
-      sha256 "136bb914e471728a17ba2101a296bed3f259fb52bf1ceaae53da0a980b7b5f6d"
+      url "https://github.com/r/morph/releases/download/v0.49.1/morph-aarch64-apple-darwin.tar.gz"
+      sha256 "e43a4217bc9e8b85c22bad4d68fc7e8bd36d188a4339c5139bab5b7aef2a307b"
     else
       odie "morph does not currently ship Intel macOS binaries; install from source via 'cargo install --path morph-cli && cargo install --path morph-mcp'."
     end
@@ -15,11 +15,11 @@ class Morph < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/r/morph/releases/download/v0.48.3/morph-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "df8a6066d0295e51cea484cede403b2029b1fe4cafd26be6ad49695f99ff1b52"
+      url "https://github.com/r/morph/releases/download/v0.49.1/morph-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "82fa4cb4fd42bf058439c2eb93e29221e9af048a4b881368d86f4e856c75559e"
     else
-      url "https://github.com/r/morph/releases/download/v0.48.3/morph-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "009ea6719da6f4d6b2d704f6173bc4fd8b807e6f65694c026b6a686c6406c46c"
+      url "https://github.com/r/morph/releases/download/v0.49.1/morph-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b5a7828777192ec51b100fec6c1eb37af58c97510986f8d4d3d7e895cba5b95d"
     end
   end
 
